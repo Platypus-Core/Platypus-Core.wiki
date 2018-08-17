@@ -1,1 +1,2 @@
+- Nécessite Windows 10 ou supérieur
 - Nécessite Unreal Engine 4.20.1 ou supérieur
